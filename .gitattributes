@@ -1,0 +1,8 @@
+* text=auto
+*.cmd text eol=crlf
+*.py text eol=lf
+*.lua text eol=lf
+*.csv text eol=crlf
+*.ttf binary
+*.png binary
+*.face binary

@@ -1,0 +1,34 @@
+# Local build checks and Python caches
+/源码/构建测试/
+__pycache__/
+*.py[cod]
+/源码/晨序/tmp*/
+
+# Downloaded installer, retained locally
+/工具/*.msi
+
+# Local configuration and editor state
+.env
+.env.*
+.venv/
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+
+# Personal schedules, installed packages and earlier projects remain local
+/本地备份/
+/work/
+/表盘/
+/应用/
+/工具/
+/源码/*
+!/源码/晨序/
+/源码/晨序/lib/
+/源码/晨序/ef/
+/源码/晨序/current.json
+/源码/晨序/current.new
+*.xlsx
+*.csv
+!/示例/课表.csv
+*.face.new
